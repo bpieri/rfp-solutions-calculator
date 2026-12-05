@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-05T09:32:25.084566+00:00",
+  "basis_report_date": "2026-12-01",
+  "tickers": {
+    "SCB": {
+      "label": "SoCal Citygate",
+      "contract_month": "Jan27",
+      "nymex": 3.584,
+      "nymex_is_live": true,
+      "basis": 1.552,
+      "combined": 5.137,
+      "next12_vs_front_pct": -12.7,
+      "prior_nymex": 3.552999973297119,
+      "prior_basis": 1.5525,
+      "prior_date": "2026-12-04"
+    },
+    "PGE": {
+      "label": "PG&E Citygate",
+      "contract_month": "Jan27",
+      "nymex": 3.584,
+      "nymex_is_live": true,
+      "basis": 0.207,
+      "combined": 3.792,
+      "next12_vs_front_pct": -11.7,
+      "prior_nymex": 3.552999973297119,
+      "prior_basis": 0.2075,
+      "prior_date": "2026-12-04"
+    },
+    "DKR": {
+      "label": "Transco Zone 5",
+      "contract_month": "Jan27",
+      "nymex": 3.584,
+      "nymex_is_live": true,
+      "basis": 3.362,
+      "combined": 6.947,
+      "next12_vs_front_pct": -44.1,
+      "prior_nymex": 3.552999973297119,
+      "prior_basis": 3.3625,
+      "prior_date": "2026-12-04"
+    }
+  }
+}
