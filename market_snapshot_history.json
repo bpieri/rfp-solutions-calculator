@@ -1,0 +1,44 @@
+{
+  "SCB": {
+    "today": {
+      "date": "2026-12-19",
+      "contract_month": "Jan27",
+      "nymex": 3.571000099182129,
+      "basis": 1.1175
+    },
+    "prior": {
+      "date": "2026-12-18",
+      "contract_month": "Jan27",
+      "nymex": 3.571000099182129,
+      "basis": 1.1175
+    }
+  },
+  "PGE": {
+    "today": {
+      "date": "2026-12-19",
+      "contract_month": "Jan27",
+      "nymex": 3.571000099182129,
+      "basis": 0.29
+    },
+    "prior": {
+      "date": "2026-12-18",
+      "contract_month": "Jan27",
+      "nymex": 3.571000099182129,
+      "basis": 0.29
+    }
+  },
+  "DKR": {
+    "today": {
+      "date": "2026-12-19",
+      "contract_month": "Jan27",
+      "nymex": 3.571000099182129,
+      "basis": 2.1875
+    },
+    "prior": {
+      "date": "2026-12-18",
+      "contract_month": "Jan27",
+      "nymex": 3.571000099182129,
+      "basis": 2.1875
+    }
+  }
+}
